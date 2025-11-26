@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+<h2>Positive / Negative / Zero Checker</h2>
+<!-- Input field jahan user number likhega -->
+<p>Number likhein:</p>
+<input id="num" type="number">
+<br><br>
+<!-- Button jise click karne par result show hoga -->
+<button onclick="checkNumber()">Check</button>
+<h3>Result:</h3>
+<div id="result"></div>
+<script>
+// Yeh function button click par chalega
+function checkNumber() {
+// User se number le rahe hain (string ki form me)
+let n = document.getElementById("num").value;
+// String ko number me convert kar rahe hain
+let num = Number(n);
+// Roman Urdu comment: Yahan check kar rahe hain ke user ne number sahi diya ya nahi
+if (isNaN(num)) {
+document.getElementById("result").innerHTML = "Meherbani kar ke sahih number daakhilkarein.";
+} else {
+// Roman Urdu: Ab number positive, negative ya zero check kar rahe hain
+if (num > 0) {
+document.getElementById("result").innerHTML = "Number Positive hai.";
+}
+else if (num < 0) {
+document.getElementById("result").innerHTML = "Number Negative hai.";
+
+}
+else {
+document.getElementById("result").innerHTML = "Number Zero hai.";
+}
+}
+}
+</script>
+</body>
+</html>
+
